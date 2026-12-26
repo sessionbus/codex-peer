@@ -4,7 +4,7 @@ go 1.24
 
 require (
 	github.com/BurntSushi/toml v1.6.0
-	github.com/antst/sessionbus/bus/sdk/go v0.5.17-0.20261226115629-3fc8749e6f2a
+	github.com/antst/sessionbus/bus/sdk/go v0.5.17-0.20261226121051-2bd87143bc51
 	golang.org/x/sys v0.30.0
 )
 

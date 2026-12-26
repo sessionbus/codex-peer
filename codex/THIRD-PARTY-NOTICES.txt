@@ -24,7 +24,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-github.com/antst/sessionbus/bus/sdk/go v0.5.17-0.20261226115629-3fc8749e6f2a
+github.com/antst/sessionbus/bus/sdk/go v0.5.17-0.20261226121051-2bd87143bc51
 ============================================================================
 
 MIT License
