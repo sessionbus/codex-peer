@@ -49,3 +49,11 @@ Codex now delegates transfer-path binding to the already-pinned common MCP helpe
 The existing eleven path cases and broker/lane regressions pass. In separate copies, omitting each production callsite's binding independently fails its existing boundary assertion; neither failure is a build error or timeout. Normal and race tests, build, vet, lint, packaging, installer fixture and workflow checks passed on source `1883a707f51de46448934c783cf64ddf61da0300`.
 
 A permanent development installation of that source was exercised with native Codex 0.167.2 and effective route `openai`. One interactive sender and one lane each offered relative `u1.bin` once from different native working directories. Their distinct 1 MiB contents arrived at the receiver's separate destinations with matching operator-checked hashes and completed terminal notices. Each exact transfer ID was accepted once. An Enter-only correction submitted text left in the receiver's composer; no prompt, offer or status call was replayed. The lane's explicit Run and automatic completion-notice Run were both collected and acknowledged before close. Both interactive sessions exited with status 0, and the original process/session identities passed postflight. This is scoped relative-source evidence, not a full matrix or macOS native result. The test host remains on the honestly labelled development build; this change has no standalone release.
+
+On Linux with Codex CLI 0.180.0 and installed peer v0.5.16 (`1dc29a9`),
+a peer correction received an `injected` receipt while a managed lane ran
+a foreground command. Native history recorded the correction about a quarter
+second before the interrupt. The Run returned `interrupted`, and a separate
+recovery Run recalled the exact correction from history. This case covers a
+steer already recorded before cancellation. It leaves the fate of a still
+unrecorded steer and the interactive Escape path open.

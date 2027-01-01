@@ -96,6 +96,10 @@ history, replay, Run events, lane lifecycle events or native model content.
 
 ## Choose independent lane policies
 
+Use the Sessionbus `models` action with `product` and optional `host`
+to get the model IDs for a fresh lane. If the returned state is `available`,
+pass a returned ID unchanged as `open.model` when spawning on that host.
+
 Fresh lanes default to `persistent:false` and `auto_close_ms:60000`.
 Persistence controls owner-exit cleanup only. Automatic close starts after a
 native completed, failed or interrupted terminal, not at Open; set
